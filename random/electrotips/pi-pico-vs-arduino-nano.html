@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pi Pico vs Arduino Nano</title>
+    <link rel="stylesheet" href="article.css" />
+  </head>
+  <body>
+    <header>
+      <a href="./">Back</a>
+      <h1>Pi Pico vs Arduino Nano</h1>
+      <p class="s">Which microcontroller is better?</p>
+    </header>
+    <hr>
+    <main>
+      <details class="tldr" open>
+        <summary>TL;DR</summary>
+        <div class="rb">
+          Raspberry Pi Pico (3.3V) is usually cheaper money-wise and better for more demanding projects that
+          need many peripherals. <br />
+          Arduino Nano is slightly more expensive but better for smaller projects that need 5V.
+        </div>
+      </details>
+      <div class="media">
+      <div class="img">
+        <img src="media/arduino-nano.jpeg" title="Arduino Nano" height="300">
+        <img src="media/rpi-pico-1.jpeg" title="Raspberry Pi Pico" height="300">
+      </div>
+      <div class="captions">
+        <span>Arduino Nano</span>
+        <span>Pi Pico</span>
+      </div>
+    </div>
+      <p>Raspberry Pi Pico and Arduino Nano are two of the most common microcontrollers you'll see. <br>
+      But how do you decide which is better for your project? <br>
+      I've put together a table below outlining the differences. <br>
+      Note that these specs are typical for clone boards, not official boards. </p>
+
+      <table class="f-style">
+        <tr>
+          <th>Feature</th>
+          <th>Arduino Nano V3</th>
+          <th>Pi Pico RP2040</th>
+          <th>Winner</th>
+        </tr>
+        <tr>
+          <td class="note" title="The products shown are not sponsored.">Reference</td>
+          <td><a href="https://www.amazon.com/dp/B0D5LYFRQP">Arduino Nano</a></td>
+          <td><a href="https://www.amazon.com/dp/B0GX9N8LH9">Pi Pico</a></td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>Price per 3</td>
+          <td>$15.20</td>
+          <td>$11.99</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Voltage</td>
+          <td>5V logic/output & 3.3V output</td>
+          <td>3.3V Only</td>
+          <td>Arduino Nano</td>
+        </tr>
+        <tr>
+          <td>RAM</td>
+          <td>2KB</td>
+          <td>264KB</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Flash</td>
+          <td>32KB, 1KB EEPROM</td>
+          <td>2MB</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Processing Speed</td>
+          <td>1 core, 16 MHz</td>
+          <td>2 core, 133 MHz</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Processor</td>
+          <td>8-bit AVR</td>
+          <td>32-bit Cortex M0+</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>GPIO</td>
+          <td>22 GPIO, 6 PWM</td>
+          <td>26 GPIO, 16 PWM</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Peripherals</td>
+          <td>1x I2C/SPI/UART</td>
+          <td>2x I2C/SPI/UART, PIO</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Analog Inputs</td>
+          <td>8 pins, 10-bit res</td>
+          <td>3 pins, 12-bit res</td>
+          <td>Arduino Nano</td>
+        </tr>
+        <tr>
+          <td>USB</td>
+          <td>CH340, USB-C/Mini-B</td>
+          <td>Native USB 1.1, USB-C/Micro USB</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Languages</td>
+          <td>C/C++</td>
+          <td>Micro/CircuitPython, C/C++</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>IDEs</td>
+          <td>Arduino IDE, PlatformIO</td>
+          <td>Thonny, Arduino IDE, PlatformIO</td>
+          <td>Pi Pico</td>
+        </tr>
+        <tr>
+          <td>Size</td>
+          <td>18x45mm, 30 pins</td>
+          <td>21x51mm, 40 pins</td>
+          <td>Arduino Nano</td>
+        </tr>
+        <tr>
+          <td>Overall Wins</td>
+          <td>3 wins</td>
+          <td>9 wins</td>
+          <td>Pi Pico</td>
+        </tr>
+      </table>
+
+      <p>Overall, the Pi Pico is better if you need more processing capability, memory/flash, and output. <br>
+        The Arduino Nano is better if you need 5V logic, smaller size, more analog input, and don't need as much processing speed. </p>
+    </main>
+  </body>
+</html>
