@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resistors For Beginners</title>
+    <link rel="stylesheet" href="article.css" />
+    <link rel="stylesheet" href="acss/resistors-for-beginners.css" />
+  </head>
+  <body>
+    <header>
+      <a href="./">Back</a>
+      <h1>Resistors For Beginners</h1>
+      <p class="s">Learn to read the color codes and know how they work.</p>
+      <p class="s status">This article is not yet finished.</p>
+    </header>
+    <hr />
+    <main>
+      <p>
+        Resistors are arguably the most common component you'll use. Most people
+        will give you the analogy of water in a pipe. A resistor is simply a
+        pinch in the pipe that reduces how much water flows. Similarly in
+        electricity, a resistor limits how much current flows in a circuit. A
+        very common use is to stop LEDs from burning out. You simply put a 220
+        ohm (or similar value) resistor in series with the LED before adding
+        power. There are two main types of resistors: carbon film (almost always
+        beige/tan and 4 color bands) and metal film (almost always blue with 5
+        bands). Metal film (blue) resistors are more precise and are the better
+        option for circuits, though they are slightly more expensive than carbon
+        film (beige/tan).
+      </p>
+      <p>
+        However, the color codes can be a bit confusing. For example, the 220
+        ohm metal film resistor has a color code of Red-Red-Black-Black-Brown.
+        What does this mean? Before we get into what the colors mean, you need
+        to know how to read them. On both types of resistors, the last band has
+        a space between the previous 3 or 4 colors. This means if the first band
+        you read has a larger space in between than the other bands, you need to
+        flip over the resistor. Now let's get into the color codes. This table
+        helps you know the differences.
+      </p>
+      <p>
+        <a class="buttonlink" href="media/resistorchart.png" download
+          >Click here to download this table as an image.</a
+        >
+      </p>
+      <table class="rtable">
+        <tr>
+          <th>Color</th>
+          <th>1st Band</th>
+          <th>2nd Band</th>
+          <th
+            class="note"
+            title="This column is only for 5 band metal film resistors. For 4 band carbon film resistors skip this column; the 3rd band is the multiplier."
+          >
+            3rd Band
+          </th>
+          <th>Multiplier</th>
+          <th>Tolerance</th>
+        </tr>
+        <tr>
+          <td>Black</td>
+          <td>0</td>
+          <td>0</td>
+          <td>0</td>
+          <td>1Ω</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Brown</td>
+          <td>1</td>
+          <td>1</td>
+          <td>1</td>
+          <td>10Ω</td>
+          <td>± 1%</td>
+        </tr>
+        <tr>
+          <td>Red</td>
+          <td>2</td>
+          <td>2</td>
+          <td>2</td>
+          <td>100Ω</td>
+          <td>± 2%</td>
+        </tr>
+        <tr>
+          <td>Orange</td>
+          <td>3</td>
+          <td>3</td>
+          <td>3</td>
+          <td>1KΩ</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Yellow</td>
+          <td>4</td>
+          <td>4</td>
+          <td>4</td>
+          <td>10KΩ</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Green</td>
+          <td>5</td>
+          <td>5</td>
+          <td>5</td>
+          <td>100KΩ</td>
+          <td>± 0.5%</td>
+        </tr>
+        <tr>
+          <td>Blue</td>
+          <td>6</td>
+          <td>6</td>
+          <td>6</td>
+          <td>1MΩ</td>
+          <td>± 0.25%</td>
+        </tr>
+        <tr>
+          <td>Violet</td>
+          <td>7</td>
+          <td>7</td>
+          <td>7</td>
+          <td>10MΩ</td>
+          <td>± 0.10%</td>
+        </tr>
+        <tr>
+          <td>Gray</td>
+          <td>8</td>
+          <td>8</td>
+          <td>8</td>
+          <td>100MΩ</td>
+          <td>± 0.05%</td>
+        </tr>
+        <tr>
+          <td>White</td>
+          <td>9</td>
+          <td>9</td>
+          <td>9</td>
+          <td>1GΩ</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Gold</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.1Ω</td>
+          <td>± 5%</td>
+        </tr>
+        <tr>
+          <td>Silver</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td>0.01Ω</td>
+          <td>± 10%</td>
+        </tr>
+      </table>
+      <p>
+        For example, if your resistor has the color codes
+        Blue-Gray-Black-Black-Brown,
+        <span
+          class="note"
+          title="Though, you're probably not going to be using a 680 ohm resistor in place of more common ones."
+          >that resistor is a 680Ω</span
+        >, 1% tolerance resistor.
+      </p>
+
+    </main>
+  </body>
+</html>

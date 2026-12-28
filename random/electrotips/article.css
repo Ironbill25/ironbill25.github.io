@@ -44,6 +44,26 @@
   text-decoration:underline dotted;
 }
 
+.buttonlink {
+  border:1px solid rgb(78, 78, 78);
+  background:gray;
+  color:white;
+  border-radius:10px;
+  padding:4px;
+  cursor:pointer;
+  font-size:0.75em;
+  text-decoration:none;
+}
+
+.buttonlink:hover {
+  border:1px solid rgb(60, 60, 60);
+  background:rgb(90, 90, 90);
+}
+
+.status {
+  font-style:italic;
+}
+
 table {
   border:1px solid #ddd;
 }
@@ -84,4 +104,9 @@ td, th {
 
 tr:nth-child(even) {
   background-color:#ddd;
+}
+
+p {
+  max-width:40vw;
+  text-wrap:pretty;
 }

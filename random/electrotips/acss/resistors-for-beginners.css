@@ -1,0 +1,59 @@
+.rtable tr:nth-child(2) {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(3) {
+  background-color: #7b4b2a;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(4) {
+  background-color: #d32f2f;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(5) {
+  background-color: #f57c00;
+  color: #111111;
+}
+
+.rtable tr:nth-child(6) {
+  background-color: #fbc02d;
+  color: #111111;
+}
+
+.rtable tr:nth-child(7) {
+  background-color: #388e3c;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(8) {
+  background-color: #1976d2;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(9) {
+  background-color: #7b1fa2;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(10) {
+  background-color: #757575;
+  color: #ffffff;
+}
+
+.rtable tr:nth-child(11) {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.rtable tr:nth-child(12) {
+  background-color: #d4af37;
+  color: #111111;
+}
+
+.rtable tr:nth-child(13) {
+  background-color: #c0c0c0;
+  color: #111111;
+}
