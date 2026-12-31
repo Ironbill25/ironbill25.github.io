@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="css.css" />
+  </head>
+  <body>
+    <h1>Minesweeper</h1>
+    <span id="infobtn" onclick="document.getElementById('info').showModal()"
+      >Click for info</span
+    >
+    <main>
+      <div id="stats">
+        <span id="remaining"></span>
+        <span id="time">Time: 0</span>
+      </div>
+      <div id="main">
+        <div id="grid"></div>
+        <button id="win" onclick="location.reload()"></button>
+      </div>
+      <div id="difficulties">
+        <p>Difficulties (density 15%)</p>
+        <button onclick="setDiff(7,7)">Beginner (7x7)</button>
+        <button onclick="setDiff(9,9)">Easy (9x9)</button>
+        <button onclick="setDiff(13,13)">Medium (13x13)</button>
+        <button onclick="setDiff(16,16)">Hard (16x16)</button>
+        <button onclick="setDiff(30,16)">Expert (30x16)</button>
+        <button onclick="setDiff(32,26)">Master (32x26)</button>
+      </div>
+    </main>
+    <dialog id="info">
+      <div id="infotop">
+        <h2>Information</h2>
+        <span onclick="document.getElementById('info').close();" id="closeinfo">X</span>
+      </div>
+      <p>This Minesweeper game was made in about 5 hours, so it might have a bug or two.
+      Currently supported features: basic gameplay, timer, win/lose, chording, and zero fill.
+    No AI was used in the creation of this game.</p>
+    <p><a href="../">Click here to go back to the Web Arcade</a></p>
+    </dialog>
+    <script src="js.js"></script>
+    <script data-goatcounter="https://randomnessiridium.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
