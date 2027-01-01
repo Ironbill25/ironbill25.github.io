@@ -2,8 +2,9 @@ let states = ["open", 1, 2, 3, 4, 5, 6, 7, 8, "mine", "flag", "closed"];
 const params = new URLSearchParams(window.location.search);
 let width = params.get("width") ?? 10;
 let height = params.get("height") ?? 10;
+let density = (params.get("density") ?? 15) / 100;
 let overState = 0;
-let mineCount = Math.round((width * height) * 0.15);
+let mineCount = Math.round((width * height) * density);
 let openCount = 0;
 let totalMines = mineCount;
 let firstClick = true;
@@ -15,10 +16,11 @@ let gridEl = $("#grid");
 let minesEl = $("#remaining");
 let timerEl = $("#time");
 
-window.setDiff = function(w,h) {
+window.setDiff = function(w,h,d) {
   let url = new URL(window.location.href);
   url.searchParams.set("width", w);
   url.searchParams.set("height", h);
+  url.searchParams.set("density", d);
   window.location.href = url.toString();
 }
 
